@@ -1,0 +1,20 @@
+{
+  "name": "waiter",
+  "package": "waiter",
+  "version": "1.0.0",
+  "title": "مكتبة waiter — مكتبة waiter للغة APL للغة APL",
+  "description": "مكتبة waiter للغة APL. كلمات عربية للغة APL تلف حزمة waiter.",
+  "entry": "waiter_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "waiter"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "waiter"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-waiter"
+}
