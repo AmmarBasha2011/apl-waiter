@@ -3,7 +3,7 @@
  "package": "waiter",
  "version": "1.0.0",
  "title": "مكتبة waiter للغة APL",
- "description": "مكتبة waiter للغة APL. كلمات عربية للغة APL تلف حزمة waiter.",
+ "description": "تكرار مؤجّل للاستطلاع وإعادة المحاولة بأسماء عربية: المهلة والإحصاء.",
  "entry": "waiter_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
